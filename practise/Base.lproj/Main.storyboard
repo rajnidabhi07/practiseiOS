@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="YFv-7E-5WC">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
@@ -11,7 +11,7 @@
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="practise" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="ViewController" id="BYZ-38-t0r" customClass="ViewController" customModule="practise" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -20,8 +20,8 @@
                                 <rect key="frame" x="10" y="118" width="373" height="656"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <connections>
-                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="bxO-GH-lQ0"/>
-                                    <outlet property="delegate" destination="BYZ-38-t0r" id="Qge-X9-e6X"/>
+                                    <outlet property="dataSource" destination="BYZ-38-t0r" id="sRd-lh-giS"/>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="88f-q8-2BU"/>
                                 </connections>
                             </tableView>
                         </subviews>
@@ -35,12 +35,46 @@
                         </constraints>
                     </view>
                     <connections>
-                        <outlet property="tableviewData" destination="kf5-3q-hn6" id="SKq-dN-mRK"/>
+                        <outlet property="tableviewData" destination="kf5-3q-hn6" id="pTS-fA-GGq"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="139" y="131"/>
+        </scene>
+        <!--PaginationVC-->
+        <scene sceneID="efS-Pq-4Nn">
+            <objects>
+                <viewController storyboardIdentifier="PaginationVC" id="YFv-7E-5WC" customClass="PaginationVC" customModule="practise" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="bLm-7J-sVm">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="tUl-7N-VlD">
+                                <rect key="frame" x="10" y="118" width="373" height="656"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <connections>
+                                    <outlet property="dataSource" destination="YFv-7E-5WC" id="rs1-bA-RLa"/>
+                                    <outlet property="delegate" destination="YFv-7E-5WC" id="Jm6-6T-LcF"/>
+                                </connections>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="pqO-5b-fmE"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="tUl-7N-VlD" firstAttribute="leading" secondItem="pqO-5b-fmE" secondAttribute="leading" constant="10" id="4sR-Tp-8ri"/>
+                            <constraint firstItem="tUl-7N-VlD" firstAttribute="top" secondItem="pqO-5b-fmE" secondAttribute="top" id="YU1-vw-2Hn"/>
+                            <constraint firstItem="pqO-5b-fmE" firstAttribute="trailing" secondItem="tUl-7N-VlD" secondAttribute="trailing" constant="10" id="ku0-Ld-NMZ"/>
+                            <constraint firstItem="pqO-5b-fmE" firstAttribute="bottom" secondItem="tUl-7N-VlD" secondAttribute="bottom" constant="10" id="sCq-Ck-2dg"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tableViewData" destination="tUl-7N-VlD" id="xeU-LV-YIg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qrX-To-q1Q" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="839" y="131"/>
         </scene>
     </scenes>
     <resources>

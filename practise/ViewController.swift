@@ -12,6 +12,8 @@ class ViewController: UIViewController {
     @IBOutlet weak var tableviewData: UITableView!
     var usersArray: [ResponseUser] = []
     var identifier = "UsersCell"
+    
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         tableviewData.register(UINib(nibName: identifier, bundle: nil), forCellReuseIdentifier: identifier)

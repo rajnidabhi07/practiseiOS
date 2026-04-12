@@ -10,6 +10,8 @@ import UIKit
 class UsersCell: UITableViewCell {
 
     @IBOutlet weak var labelName: UILabel!
+    @IBOutlet weak var lableAddress: UILabel!
+    @IBOutlet weak var labelEmail: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
