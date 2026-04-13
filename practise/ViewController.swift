@@ -45,6 +45,15 @@ extension ViewController {
                 self.usersArray.removeAll()
                 self.usersArray.append(contentsOf: users)
                 
+//                for user in users {
+//                    self.saveUser(
+//                        id: Int64(user.id),
+//                        username: user.username,
+//                        email: user.email,
+//                        city: user.address.city
+//                    )
+//                }
+                
                 DispatchQueue.main.async {
                     self.tableviewData.reloadData()
                 }
@@ -68,5 +77,23 @@ extension ViewController: UITableViewDelegate, UITableViewDataSource {
         return cell
     }
     
+    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        
+        let selectedUser = usersArray[indexPath.row]
+            
+//            if let user = getUser(byEmail: selectedUser.email) {
+//                print("✅ From DB:", user.username)
+//            }
+        
+        let allUsers = getAllUsers()
+           
+           print("📦 All Users:")
+           
+           for user in allUsers {
+               print("➡️ \(user.id) | \(user.username) | \(user.email) | \(user.city)")
+           }
+//        self.deleteUser(byEmail: selectedUser.email)
+//        self.updateUser(byEmail: selectedUser.email, newUsername: "test")
+    }
     
 }
